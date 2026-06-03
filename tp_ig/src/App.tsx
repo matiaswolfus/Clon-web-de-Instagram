@@ -3,19 +3,30 @@
 import { useState } from 'react'
 import type { AppView, Post } from './Types'
 import Header from './components/header/Header'
-//import Feed from './components/Feed/Feed'
-//import Profile from './components/Profile/Profile'
+//import Sidebar from './components/Sidebar/Sidebar'
 import './App.css'
 
 function App() {
-  const [currentView, setCurrentView] = useState<AppView>('feed')
-  const [selectedPost, setSelectedPost] = useState<Post | null>(null)
+  const [vistaActual, setVistaActual] = useState<AppView>('feed')
+  const [postSeleccionado, setPostSeleccionado] = useState<Post | null>(null)
+
+  console.log(postSeleccionado, setPostSeleccionado)
 
   return (
     <div className="app">
-      <Header onNavigate={setCurrentView} currentView={currentView} />
-      
-   
+      <Header  />
+
+  {/*    <main className="app__main">
+        <Sidebar currentView={vistaActual} onNavigate={setVistaActual} />
+
+        {vistaActual === 'feed' && (
+          <p style={{ color: 'white', paddingTop: '80px' }}>Feed acá</p>
+        )}
+        {vistaActual === 'profile' && (
+          <p style={{ color: 'white', paddingTop: '80px' }}>Profile acá</p>
+        )}
+      </main>
+  */}
     </div>
   )
 }
