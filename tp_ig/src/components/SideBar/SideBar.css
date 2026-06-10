@@ -1,0 +1,95 @@
+/* src/components/Sidebar/Sidebar.css */
+
+.sidebar {
+  width: var(--sidebar-width);
+  min-height: calc(100vh - var(--header-height));
+  background-color: var(--bg-secondary);
+  border-right: 1px solid var(--border);
+  display: flex;
+  flex-direction: column;
+  padding: 24px 0;
+  position: sticky;
+  top: var(--header-height);
+}
+
+.sidebar__perfil {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 16px 24px;
+  border-bottom: 1px solid var(--border);
+  gap: 8px;
+}
+
+.sidebar__avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--accent);
+}
+
+.sidebar__nombre {
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin: 0;
+}
+
+.sidebar__username {
+  font-size: 13px;
+  color: var(--text-secondary);
+  margin: 0;
+}
+
+.sidebar__stats {
+  display: flex;
+  gap: 16px;
+  margin-top: 4px;
+}
+
+.sidebar__stat {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background-color: var(--bg-primary);
+  border-radius: 20px;
+  padding: 6px 14px;
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.sidebar__nav {
+  display: flex;
+  flex-direction: column;
+  padding: 16px 0;
+  gap: 4px;
+}
+
+.sidebar__nav-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 14px 24px;
+  background: none;
+  border: none;
+  border-left: 3px solid transparent;
+  color: var(--text-secondary);
+  font-size: 15px;
+  cursor: pointer;
+  transition: all 0.2s;
+  text-align: left;
+  width: 100%;
+}
+
+.sidebar__nav-item:hover {
+  color: var(--text-primary);
+  background-color: var(--bg-primary);
+}
+
+.sidebar__nav-item--activo {
+  color: var(--text-primary);
+  border-left: 3px solid var(--accent);
+  background-color: var(--bg-primary);
+}
