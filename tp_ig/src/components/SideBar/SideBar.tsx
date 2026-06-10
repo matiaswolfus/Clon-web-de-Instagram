@@ -5,8 +5,8 @@ import './Sidebar.css'
 
 interface PropiedadesSidebar {
     //NO SABIAMOS BIEN COMO USAR INTERFACE ASI QUE NOS AYUDAMOS CON IA - CHATGPT
-  vistaActual: string
-  alNavegar: (vista: string) => void
+  vistaActual: AppView
+  alNavegar: (vista: AppView) => void
 }
 
 function Sidebar({ vistaActual, alNavegar }: PropiedadesSidebar) {

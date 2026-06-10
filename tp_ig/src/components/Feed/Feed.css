@@ -1,0 +1,19 @@
+/* src/components/Feed/Feed.css */
+
+.feed {
+  width: 100%;
+}
+
+.feed__titulo {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+}
+
+.feed__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}

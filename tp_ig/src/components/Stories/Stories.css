@@ -1,0 +1,65 @@
+/* src/components/Stories/Stories.css */
+
+.stories {
+  padding: 24px 0 16px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 24px;
+}
+
+.stories__titulo {
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--text-primary);
+  letter-spacing: 1px;
+  margin-bottom: 16px;
+}
+
+.stories__lista {
+  display: flex;
+  gap: 24px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+}
+
+.stories__lista::-webkit-scrollbar {
+  height: 4px;
+}
+
+.stories__lista::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.stories__lista::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 2px;
+}
+
+.stories__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.stories__circulo {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  padding: 3px;
+  background: linear-gradient(45deg, var(--accent), #ff6b6b, #ffd93d);
+}
+
+.stories__imagen {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid var(--bg-secondary);
+}
+
+.stories__username {
+  font-size: 12px;
+  color: var(--text-secondary);
+}

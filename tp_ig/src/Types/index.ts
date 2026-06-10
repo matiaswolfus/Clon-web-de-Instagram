@@ -9,6 +9,7 @@ export interface CatImage {
   height: number;
 }
 
+
 // ─── Post enriquecido (CatImage + metadata simulada) ───────
 export interface Post {
   id: string;

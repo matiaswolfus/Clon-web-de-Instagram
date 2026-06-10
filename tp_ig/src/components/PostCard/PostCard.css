@@ -1,0 +1,80 @@
+/* src/components/PostCard/PostCard.css */
+
+.post-card {
+  position: relative;
+  cursor: pointer;
+  border-radius: 8px;
+  overflow: hidden;
+  aspect-ratio: 1;
+}
+
+.post-card__imagen-container {
+  position: relative;
+  width: 100%;
+  height: 100%;
+}
+
+.post-card__imagen {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.post-card__overlay {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  padding: 12px;
+  background: linear-gradient(transparent, rgba(0,0,0,0.7));
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+
+.post-card__usuario {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.post-card__avatar {
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid white;
+}
+
+.post-card__username {
+  font-size: 12px;
+  color: white;
+  font-weight: 500;
+}
+
+.post-card__acciones {
+  display: flex;
+  gap: 8px;
+}
+
+.post-card__btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: white;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  padding: 4px;
+  transition: transform 0.2s;
+}
+
+.post-card__btn:hover {
+  transform: scale(1.2);
+}
+
+.post-card__btn--activo {
+  color: var(--accent);
+}

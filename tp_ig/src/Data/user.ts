@@ -1,9 +1,9 @@
-//ia me dijo que vaya el user hardcodeado
+//esto es para prefabricar al user 
 
 import type { User } from '../Types';
 export const loggedUser: User = {
-  username: "mati.wolf",
-  fullName: "Matías Wolfus",
+  username: "facu.peri",
+  fullName: "facu peri",
   avatar: "https://i.pravatar.cc/150?img=12",
   bio: "🐱 Cat lover | Buenos Aires",
   postsCount: 42,

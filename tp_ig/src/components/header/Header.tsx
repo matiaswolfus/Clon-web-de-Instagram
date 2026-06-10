@@ -1,12 +1,6 @@
 // src/components/Header/Header.tsx
 
-import type { AppView } from '../../Types'
 import './Header.css'
-
-interface PropiedadesHeader {
-  vistaActual: AppView
-  alNavegar: (vista: AppView) => void
-}
 
 function Header() {
   return (
