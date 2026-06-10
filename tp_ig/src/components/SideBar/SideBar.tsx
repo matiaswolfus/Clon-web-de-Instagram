@@ -39,7 +39,7 @@ function Sidebar({ vistaActual, alNavegar }: PropiedadesSidebar) {
         </div>
       </div>
 
-      {/* Navegación */}
+      {/* Navegación */ }
       <nav className="sidebar__nav">
         <button
           className={`sidebar__nav-item ${vistaActual === 'feed' ? 'sidebar__nav-item--activo' : ''}`}

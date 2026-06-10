@@ -14,7 +14,7 @@ function PostCard({ post, alClickear }: PropiedadesPostCard) {
   const [cantidadLikes, setCantidadLikes] = useState(post.likes)
 
   const toggleLike = (e: React.MouseEvent) => {
-    e.stopPropagation() //quedate acá, no subas más
+    e.stopPropagation() //quedate acá, no subas más es el stop propagation
     if (DiMegusta) {
       setCantidadLikes(cantidadLikes - 1)
     } else {

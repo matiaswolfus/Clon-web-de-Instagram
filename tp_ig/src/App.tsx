@@ -7,6 +7,8 @@ import Sidebar from './components/SideBar/SideBar'
 import Stories from './components/Stories/Stories'
 import Feed from './components/Feed/Feed'
 import './App.css'
+import PostModal from './components/PostModal/PostModal'
+
 
 function App() {
   const [vistaActual, setVistaActual] = useState<AppView>('feed')
@@ -32,6 +34,12 @@ function App() {
           {vistaActual === 'profile' && (
             <p style={{ color: 'white' }}>Profile acá</p>
           )}
+          {postSeleccionado && (
+            <PostModal
+              post={postSeleccionado}
+              alCerrar={() => setPostSeleccionado(null)}
+            />  
+     )}
         </div>
       </main>
     </div>
