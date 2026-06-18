@@ -1,14 +1,12 @@
-// src/App.tsx
-
 import { useState } from 'react'
 import type { AppView, Post } from './Types'
 import Header from './components/header/Header'
 import Sidebar from './components/SideBar/SideBar'
 import Stories from './components/Stories/Stories'
 import Feed from './components/Feed/Feed'
-import './App.css'
+import Profile from './components/Profile/Profile'
 import PostModal from './components/PostModal/PostModal'
-
+import './App.css'
 
 function App() {
   const [vistaActual, setVistaActual] = useState<AppView>('feed')
@@ -21,9 +19,9 @@ function App() {
       <main className="app__main">
         <Sidebar vistaActual={vistaActual} alNavegar={setVistaActual} />
 
-        <div className="contenido-feed">
+        <div className="contenido-feed"> 
           {vistaActual === 'feed' && (
-            <> {/* las llavecitas son para que se vea al costado del sidebar */}
+            <>  {/* las llavecitas son para que se vea al costado del sidebar */}
               <Stories />
               <Feed
                 postSeleccionado={postSeleccionado}
@@ -32,16 +30,17 @@ function App() {
             </>
           )}
           {vistaActual === 'profile' && (
-            <p style={{ color: 'white' }}>Profile acá</p>
+            <Profile alSeleccionarPost={setPostSeleccionado} />
           )}
-          {postSeleccionado && (
-            <PostModal
-              post={postSeleccionado}
-              alCerrar={() => setPostSeleccionado(null)}
-            />  
-     )}
         </div>
       </main>
+
+      {postSeleccionado && (
+        <PostModal
+          post={postSeleccionado}
+          alCerrar={() => setPostSeleccionado(null)}
+        />
+      )}
     </div>
   )
 }
